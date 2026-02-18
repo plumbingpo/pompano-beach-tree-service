@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pompanobeachtreeservices.com/sitemap.xml
